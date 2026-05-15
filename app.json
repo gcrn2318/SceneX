@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "SceneX",
+    "slug": "scenex-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "scenesolver",
+    "android": {
+      "package": "com.scenesolver",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.INTERNET"
+      ],
+      "usesCleartextTraffic": false
+    },
+    "ios": {
+      "bundleIdentifier": "com.scenesolver",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app requires camera access to scan scenes.",
+        "NSPhotoLibraryUsageDescription": "This app requires photo library access to save and share scenes."
+      }
+    },
+    "plugins": [
+      [
+        "expo-router"
+      ],
+      "expo-secure-store",
+      "expo-video"
+    ],
+    "assetBundlePatterns": [
+      "assets/**/*",
+      "app/**/*",
+      "components/**/*",
+      "constants/**/*",
+      "contexts/**/*",
+      "hooks/**/*",
+      "types/**/*"
+    ],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "a102c26c-8a18-4f43-8683-154009f479c4"
+      }
+    }
+  }
+}
